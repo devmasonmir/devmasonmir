@@ -36,6 +36,27 @@ Selected projects showcasing data platform engineering, lakehouse modernization,
 - **[Healthcare FHIR Lakehouse and Clinical Analytics](https://github.com/devmasonmir/healthcare-fhir-lakehouse-platform):** Synthetic FHIR parsing, HL7/EHR interoperability patterns, clinical validation, privacy-aware design, and Snowflake/dbt architectures.
 - **[Enterprise Cloud Data Migration and Modern ELT](https://github.com/devmasonmir/enterprise-cloud-data-migration):** Parameterized incremental extraction, source-to-target reconciliation, AWS infrastructure examples, and data warehouse modernization patterns.
 
+## Reproduce the examples
+
+The implementation repositories use synthetic inputs and include dependency-free
+regression suites. From the root of any repository, run the shared checks with
+Python 3.10 or later:
+
+```bash
+python -m compileall -q src tests
+python -m unittest discover -s tests -v
+```
+
+| Repository | Regression scope |
+| --- | --- |
+| [Real-Time Data Streaming and Lakehouse Platform](https://github.com/devmasonmir/realtime-lakehouse-streaming-platform) | CDC operation generation, event contracts, batch quarantine behavior, deduplication, and offline JSON validation |
+| [AI and Machine Learning Data Platform](https://github.com/devmasonmir/ai-ml-data-platform) | Feature aggregation, PSI drift classification, and RAG dataset preparation |
+| [Healthcare FHIR Lakehouse and Clinical Analytics](https://github.com/devmasonmir/healthcare-fhir-lakehouse-platform) | FHIR parsing, clinical data contracts, coding and subject normalization, and MRN pseudonymization |
+| [Enterprise Cloud Data Migration and Modern ELT](https://github.com/devmasonmir/enterprise-cloud-data-migration) | Parameterized watermark extraction, synthetic batch validation, and source-to-target reconciliation |
+
+Each project README contains its setup and demonstration commands. Tests and
+sample records are synthetic and do not contain employer or patient data.
+
 ## Core technical expertise
 
 | Area | Technologies and practices |
